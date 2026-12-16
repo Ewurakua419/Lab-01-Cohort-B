@@ -1,18 +1,25 @@
-## Getting Started
+# Lab 1 (Cohort B): Football Player Profile
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**Course:** Object-Oriented Programming (Java), Ashesi University
+**Author:** Ewurakua Amoah (74492028)
 
-## Folder Structure
+A Java console program, built as a series of tasks, that collects a football player's details and derives information from them.
 
-The workspace contains two folders by default, where:
+## Tasks
+1. Read and display the player's name, age, height, weight and jersey number
+2. Convert units: pounds to kilograms, centimetres to metres (using constants)
+3. Practise increment and decrement operators on age and jersey number
+4. Format the player report
+5. Categorise the player by age: **Rising Star** (under 20), **Prime Player** (20–30), **Veteran** (over 30)
+6–7. Map the jersey number to a position (Goalkeeper, Defender, Midfielder, Winger, …) using `if`/`else` and then `switch`
+8. Decide whether a Prime Player makes the starting lineup, based on weight
+9. Use a ternary operator to decide whether the player should **Play** or **Rest**
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Concepts practised
+Variables and data types · `Scanner` input · arithmetic · `if` / `else` · `switch` · ternary operator · `final` constants
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+```bash
+cd src
+javac FootballPlayer.java
+java FootballPlayer
+```
